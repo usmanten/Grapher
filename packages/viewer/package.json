@@ -26,11 +26,11 @@
   },
   "devDependencies": {
     "@grapher/core": "workspace:*",
-    "@playwright/test": "^1.64.1",
-    "@types/react": "^19.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "vite": "^8.3.4",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1",
     "vite-plugin-singlefile": "^2.3.4"
   }
 }
